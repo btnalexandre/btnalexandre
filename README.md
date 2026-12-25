@@ -13,7 +13,7 @@ le code et optimiser les cycles de delivery.
 
 **Stack** : React · Next.js · TypeScript · Tailwind CSS · Node.js
 
-🚀 Dispo pour de nouveaux projets : [alexandrebettan.fr](https://alexandrebettan.fr)
+🚀 Dispo pour de nouveaux projets : [alexandrebettan.fr](https://alexandrebettan.fr/?utm_source=github)
 
 ## Mes contributions sur GitLab
 ![GitLab Contributions](https://gitblend.com/api/contributions?username=btnalexandre&theme=github)
